@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.container{
+    max-width:500px;
+    margin:100px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Contact Info */
+.contact-info{
+    background:#f0f4ff;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.contact-info a{
+    color:#2196f3;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.contact-info a:hover{
+    text-decoration:underline;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196f3;
+    color:white;
+    border:none;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1976d2;
+}
+
+.back-link{
+    display:block;
+    text-align:center;
+    margin-top:15px;
+    text-decoration:none;
+    color:#2196f3;
+} 
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Contact Me</h2>
+
+    <!-- Your Contact Details -->
+    <div class="contact-info">
+        <p>📞 <strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+        <p>📧 <strong>Email:</strong> <a href="mailto:nihaal@email.com">nihaal@email.com</a></p>
+        <p>💼 <strong>LinkedIn:</strong> 
+            <a href="https://www.linkedin.com/in/your-linkedin-id" target="_blank">
+                linkedin.com/in/your-linkedin-id
+            </a>
+        </p>
+    </div>
+
+    <!-- Contact Form -->
+    <form onsubmit="return sendMsg()">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+</div>
+
+<script>
+function sendMsg(){
+    alert("Message sent successfully!");
+    return false;
+}
+</script>
+
+<footer>
+    <p>© 2025 Nihaal | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
